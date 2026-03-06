@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Lanchonete - Pedidos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Sistema de Pedidos</h2>
+
+        <!-- FORMULÁRIO DE CADASTRO -->
+        <div class="formulario">
+            <input type="text" id="cliente" placeholder="Nome do cliente">
+            <input type="text" id="produto" placeholder="Produto">
+            <input type="number" id="quantidade" placeholder="Quantidade" min="1">
+            <input type="number" id="valor_total" placeholder="Valor total (R$)" step="0.01">
+            <button onclick="cadastrarPedido()">Cadastrar</button>
+        </div>
+
+        <h3>Lista de Pedidos</h3>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Cliente</th>
+                    <th>Produto</th>
+                    <th>Qtd</th>
+                    <th>Valor</th>
+                    <th>Status</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody id="tabelaPedidos"></tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
